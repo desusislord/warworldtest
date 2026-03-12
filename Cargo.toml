@@ -1,0 +1,19 @@
+[package]
+name = "warworldtest"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+winit = "0.30"
+wgpu = "22.0"
+pollster = "0.3"
+log = "0.4"
+env_logger = "0.11"
+bytemuck = { version = "1.16", features = ["derive"] }
+
+[features]
+double_precision = []
+
+[[bin]]
+name = "warworldtest"
+path = "src/main.rs"
