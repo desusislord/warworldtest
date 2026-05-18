@@ -7,7 +7,7 @@
 
 struct VertexInput{
     @location(0) position: vec3<f32>,
-    @location(1)color: vec3<f32>,
+    @location(1) color: vec3<f32>,
     @location(2)instance_offset: vec3<f32>,
 }
 
@@ -18,7 +18,7 @@ struct VertexOutput{
     @builtin(position) clip_position: vec4<f32>,
     
     // @location(0) passes custom data to the fragment shader. Here we pass colour.
-    @location color: vec3<f32>,
+    @location(0) color: vec3<f32>,
 }
 
 // ─────────────────────────────────────────────
