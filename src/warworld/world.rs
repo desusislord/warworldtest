@@ -1,5 +1,5 @@
 use crate::warworld::particle::Particle;
-use crate::warworld::core::Vec3;
+use crate::warworld::core::vector3::Vec3;
 use crate::warworld::precision::Real;
 
 pub struct World
@@ -9,7 +9,7 @@ pub struct World
 
 impl World
 {
-    pub fn new() -> self
+    pub fn new() -> Self
     {
         let mut particles = Vec::new();
 
